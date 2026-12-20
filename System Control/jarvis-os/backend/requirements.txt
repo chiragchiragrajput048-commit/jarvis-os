@@ -1,0 +1,31 @@
+google-genai>=1.14.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+websockets>=14.0
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+mss>=10.0.0
+Pillow>=11.0.0
+pyautogui>=0.9.54
+pynput>=1.7.7
+pyperclip>=1.9.0
+httpx>=0.28.0
+
+# Offline-First Voice, Vision & Floating Desktop Companion Dot
+PySide6-Essentials>=6.7.0
+numpy>=1.26.0
+sounddevice>=0.5.0
+faster-whisper>=1.1.0
+pyttsx3>=2.98
+edge-tts>=7.0.0
+av>=11.0.0
+
+psutil>=6.0.0
+pywin32>=306; sys_platform == "win32"
+
+# Optional higher-quality offline TTS engines (auto-detected if installed)
+# kokoro-onnx>=0.4.0
+# piper-tts>=1.2.0
+
+# Optional browser automation helper
+# playwright>=1.50.0

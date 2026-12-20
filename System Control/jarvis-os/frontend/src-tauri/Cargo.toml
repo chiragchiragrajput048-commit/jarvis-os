@@ -1,0 +1,16 @@
+[package]
+name = "jarvis-os"
+version = "1.0.0"
+description = "JarvisOS — Open-Source Real-Time Voice & Vision PC Control Assistant"
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "jarvis_os_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
